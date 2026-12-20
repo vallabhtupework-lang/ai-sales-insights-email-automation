@@ -1,5 +1,5 @@
 {
-  "name": "My workflow",
+  "name": "AI Sales Insights & Email Automation",
   "nodes": [
     {
       "parameters": {
@@ -74,7 +74,7 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "https://docs.google.com/spreadsheets/d/1Q7FMFfi77wLi51pT6Q-qR-4TYTA7nYvp94KrLKLqJjw/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1Q7FMFfi77wLi51pT6Q-qR-4TYTA7nYvp94KrLKLqJjw/edit?usp=sharing",
+          "value": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit",
           "mode": "url"
         },
         "sheetName": {
@@ -82,7 +82,7 @@
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Q7FMFfi77wLi51pT6Q-qR-4TYTA7nYvp94KrLKLqJjw/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit#gid=0"
         },
         "options": {}
       },
@@ -103,7 +103,7 @@
     },
     {
       "parameters": {
-        "sendTo": "vallabtupe3@gmail.com",
+        "sendTo": "your-email@example.com",
         "subject": "Data insight ",
         "message": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Message', ``, 'string') }}",
         "options": {}
@@ -190,8 +190,7 @@
   },
   "versionId": "b889da73-860a-4c9b-a096-65afb3e3cf1e",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "82fb6357aafd207d65f34ca6477c1ed4fa4114da359abb5bf67344319fa68d45"
+    "templateCredsSetupCompleted": true
   },
   "nodeGroups": [],
   "id": "k8Io3DAPXIojZSIZ",
